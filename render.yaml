@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: baat-live
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: baat-persistent-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: DATA_DIR
+        value: /var/data/data

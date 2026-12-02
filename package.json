@@ -1,0 +1,15 @@
+{
+  "name": "baat-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first live chat and calling web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "web-push": "^3.6.7",
+    "ws": "^8.18.3"
+  }
+}
